@@ -178,6 +178,11 @@
     .stat-card{min-width:150px; padding:8px 18px;}
     .stat-num{font-size:26px;}
   }
+  .country-list{display:grid; gap:8px; margin:10px 0;}
+  .country-list a{display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:12px; padding:12px 14px; border:1px solid var(--gold,#c9a85e); color:var(--ink,#3a2a28); text-decoration:none;}
+  .country-list s{color:#9a7c78; font-size:13px;}
+  .country-list strong{color:var(--berry); font-size:18px;}
+  .country-list em{font-style:normal; background:var(--berry); color:var(--cream); padding:5px 12px; font-size:13px;}
 </style>
 </head>
 <body>
@@ -212,7 +217,7 @@
       <p class="lede">مش بوعدك بمعجزة بأسبوع، بس فيك تبدئي تفهمي جسمك من اليوم الأول. تعب ما بينحل بالنوم، وزن ثابت، وضباب بالتفكير — كلها إشارات لخلل بإيقاعك الأيضي.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="https://wa.me/46760252874?text=%D9%85%D9%87%D8%AA%D9%85%D8%A9%20-%20%D8%A8%D8%AF%D9%8A%20%D8%A7%D8%A8%D8%AF%D8%A3">ابدئي بجلسة تعارف قصيرة</a>
-        <a class="link-ghost" href="#video">شاهدي قصتي بالفيديو ↓</a>
+        <a class="link-ghost" href="#video">شوفي قصتي على إنستغرام ↓</a>
       </div>
     </div>
     <div class="hero-art"><img src="https://cosmic-assets.unicity.com/shop2/EUROZONE/configurable_product_images/b07efcd8fb9e4bba8e106e1556dc081b/34082.webp" alt="Feel Great System" style="width:80%; height:80%; margin:10%; object-fit:contain;"></div>
@@ -230,7 +235,7 @@
     </div>
   </div>
   <div class="cta-strip on-berry">
-    <p class="motivate-line" style="color:var(--blush);">مستحيل تجربيه وتوقفي استخدامه</p>
+    <p class="motivate-line" style="color:var(--blush);">خطوتين واضحين باليوم، ومتابعة شخصية مني</p>
     <p>إذا لاقيتي حالك بأكتر من نقطة، خلينا نحكي</p>
     <a class="btn-primary on-blush" href="https://wa.me/46760252874?text=%D9%85%D9%87%D8%AA%D9%85%D8%A9%20-%20%D9%84%D8%A7%D9%82%D9%8A%D8%AA%20%D8%AD%D8%A7%D9%84%D9%8A">راسليني على واتساب</a>
   </div>
@@ -239,8 +244,8 @@
 <section class="video-section" id="video">
   <div class="video-inner">
     <p class="kicker">شوفي بنفسك</p>
-    <h2>قصص حقيقية من نفس الطريق</h2>
-    <p class="sub">مجموعة من قصص متابعات جربوا نفس الرحلة ووصلوا لنتائج حقيقية.</p>
+    <h2>قصتي ويومياتي على إنستغرام</h2>
+    <p class="sub">بشارك تجربتي الشخصية وروتيني اليومي. التجارب بتختلف من شخص لشخص.</p>
     <a class="ig-btn" href="https://www.instagram.com/merhan_lzn?stkn=MXk0MzNsZmExMmF3&utm_source=qr" target="_blank" rel="noopener">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
       شوفي القصص من هنا
@@ -297,7 +302,7 @@
 <section class="notalone">
   <div class="notalone-box">
     <h2>انتِ لستِ وحدك</h2>
-    <p>ملايين من السيدات وصلوا لصحة مستدامة بعد ما جربوا منتجات Unicity — لا تستني صحتك تروح منك عشان تبدئي. شوفي قصصهم الحقيقية وتابعي رحلتهم يوم بيوم على إنستغرام.</p>
+    <p>كثير منا بتعيش التعب لحالها وما بتحكي عنه. تابعي رحلتي يوم بيوم على إنستغرام، واسأليني أي سؤال قبل ما تقرري.</p>
     <a class="ig-btn" href="https://www.instagram.com/merhan_lzn?stkn=MXk0MzNsZmExMmF3&utm_source=qr" target="_blank" rel="noopener">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></svg>
       شوفي القصص من هنا
@@ -309,27 +314,29 @@
   <div class="wrap">
     <p class="kicker">اطلبي نظامك</p>
     <h2>Feel Great — نظام التوازن الأيضي الكامل</h2>
-    <p class="sub">حزمة تجمع Balance و Unimate سوا، مصممة تساعدك تمدّي فترة الصيام المتقطع بارتياح وتوازن مستوى السكر بجسمك.</p>
+    <p class="sub">حزمة تجمع Balance و Unimate سوا، ألياف قبل الوجبة ومشروب متة، مع ترتيب لأوقات الأكل.</p>
 
     <div class="order-card">
       <img src="https://cosmic-assets.unicity.com/shop2/EUROZONE/configurable_product_images/b07efcd8fb9e4bba8e106e1556dc081b/34082.webp" alt="Feel Great System">
       <div>
         <h3>Feel Great (2× Balance + Unimate)</h3>
-        <p class="desc">علبة شهرية كاملة — بونص: زجاجة مزج مجانية مع أول طلب.</p>
+        <p class="desc">علبة شهرية كاملة — بأوروبا: زجاجة مزج مجانية مع أول طلب. المحتوى ممكن يختلف حسب البلد.</p>
         <ul>
-          <li>تدعم الشعور بالشبع وتساعد على تمديد فترة الصيام</li>
-          <li>تحافظ على مستوى سكر صحي بالدم</li>
-          <li>تعزز التركيز والطاقة الذهنية مع Unimate</li>
+          <li>تناسب روتين ترتيب أوقات الأكل</li>
+          <li>ألياف بأكياس سهلة، قبل الأكل أو معه</li>
+          <li>مشروب متة بدون سكر، فيه كافيين</li>
         </ul>
-        <div class="price-row">
-          <span class="price-old" id="price-old-feelgreat">227.85 يورو</span>
-          <span class="price-new" id="price-new-feelgreat">175.35 يورو</span>
-          <span class="price-tag">وفّري 52.50 يورو</span>
+        <p style="font-family:'Markazi Text', serif; font-size:20px; color:var(--berry); margin-bottom:6px;">السعر حسب بلدك، والخصم بيظهر من رابطي</p>
+        <div class="country-list">
+          <a href="https://shop.unicity.com/swe/en/product/feel-great?sku=34082&referralCode=125145749" target="_blank" rel="noopener"><b>السويد</b><span><s>227.85</s> <strong>175.35 يورو</strong></span><em>اطلبي</em></a>
+          <a href="https://shop.unicity.com/deu/en/product/feel-great?sku=36522&referralCode=125145749" target="_blank" rel="noopener"><b>ألمانيا</b><span><s>230</s> <strong>177 يورو</strong></span><em>اطلبي</em></a>
+          <a href="https://shop.unicity.com/are/en/product/feel-great?sku=37913&referralCode=125145749" target="_blank" rel="noopener"><b>الإمارات</b><span><s>870</s> <strong>669 درهم</strong></span><em>اطلبي</em></a>
+          <a href="https://fg.unicity.com/saudiarabia/125145749" target="_blank" rel="noopener"><b>السعودية</b><span>السعر على الموقع</span><em>اطلبي</em></a>
+          <a href="https://wa.me/46760252874?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A8%D8%AF%D9%8A%20%D8%B3%D8%B9%D8%B1%20Feel%20Great%20%D8%A8%D8%A8%D9%84%D8%AF%D9%8A"><b>بلد ثاني</b><span>بشوفلك السعر</span><em>اسأليني</em></a>
         </div>
-        <p style="font-size:13px; color:var(--ink-soft); margin-top:-10px; margin-bottom:16px;">السعر الأساسي يتحدّث تلقائياً يومياً — سعر الخصم راح تأكديه لي بين فترة وفترة</p>
-        <p style="font-family:'Markazi Text', serif; font-size:17px; color:var(--berry); margin-bottom:14px;">نظامك الصحي يجب أن يبدأ اليوم... قبل فوات الأوان</p>
-        <a class="btn-primary" href="https://shop.unicity.com/swe/en/product/feel-great?sku=34082&referralCode=125145749" target="_blank" rel="noopener">اطلبيه الآن</a>
-        <p class="order-note">ضمان استرجاع 90 يوم · شحن مجاني مع الاشتراك الشهري</p>
+        <p style="font-size:13px; color:var(--ink-soft); margin:12px 0 16px;">أسعار شراء مرة واحدة، شاملة الضريبة وبدون الشحن، بتاريخ 25 ديسمبر 2026. السعر النهائي هو اللي بيظهر على موقع Unicity.</p>
+        <p style="font-size:13px; color:var(--ink-soft); margin-bottom:16px;">مكمل غذائي مش علاج، وUnimate فيه كافيين. إذا في حمل أو رضاعة أو سكري أو دوا دائم، اسألي طبيبك قبل الاستخدام أو الصيام.</p>
+        <p class="order-note">ضمان الاسترجاع والشحن حسب شروط Unicity ببلدك</p>
       </div>
     </div>
   </div>
@@ -339,8 +346,7 @@
   <div class="wrap">
     <p class="kicker">أضيفي لطلبك</p>
     <h2>عادة يتم شراؤه مع:</h2>
-    <p class="sub">الأسعار بعد خصم كود مرهان (20٪) — تتحدّث تلقائياً يومياً.</p>
-    <p style="font-family:'Markazi Text', serif; font-size:17px; color:var(--berry); margin-top:-18px; margin-bottom:26px;">كثيرات ممن جربن النظام قرروا يكملوا عليه لأن النتيجة تستاهل</p>
+    <p class="sub">أسعار السويد بعد الخصم. ببلدك ممكن تختلف.</p>
     <div class="cs-strip">
 
       <div class="cs-item">
@@ -418,14 +424,14 @@
   </div>
   <h2>خطوتك الأولى بترجعلك إحساسك بجسمك</h2>
   <p>ابعتيلي رسالة وخبريني وين حاسة إنك عالقة — منحدد سوا أول خطوة تناسبك.</p>
-  <p class="motivate-line" style="color:var(--blush);">تذكري إنه صحتك ونفسيتك أولوية وحق إلك... ما تهمليها عشان ما تخسري كل إشي. الصحة أولاً</p>
+  <p class="motivate-line" style="color:var(--blush);">تذكري إنه صحتك ونفسيتك أولوية وحق إلك، وخطوة صغيرة اليوم بتكفي للبداية</p>
   <a class="btn-primary on-blush" href="https://wa.me/46760252874">راسليني على واتساب</a>
   <div class="secondary-actions">
     <a href="https://www.instagram.com/merhan_lzn?stkn=MXk0MzNsZmExMmF3&utm_source=qr" target="_blank" rel="noopener">شوفي القصص من هنا</a>
     <a href="https://www.facebook.com/profile.php?id=61594327326883" target="_blank" rel="noopener">تابعيني على فيسبوك</a>
     <a href="https://www.tiktok.com/@merhanlzn" target="_blank" rel="noopener">تابعيني على تيك توك</a>
   </div>
-  <div class="foot-meta">SMART WELLNESS — محتوى توعوي، مش بديل عن استشارة طبية</div>
+  <div class="foot-meta">SMART WELLNESS — محتوى توعوي، مش بديل عن استشارة طبية. مرهان وكيلة Unicity مستقلة، وبتحصل على عمولة من الطلبات عبر روابطها.</div>
 </footer>
 
 <script>
@@ -440,30 +446,6 @@
       setTimeout(function(){ btn.textContent = original; }, 1800);
     }).catch(function(){ /* المتصفح ما يدعم النسخ التلقائي — الكود ظاهر أصلاً ليتم نسخه يدوياً */ });
   });
-})();
-</script>
-
-<script>
-// يحمّل الأسعار المحدّثة يومياً من prices.json (يتم تحديثه تلقائياً عبر GitHub Action)
-// لو فشل التحميل، تبقى الأسعار الثابتة المكتوبة بالصفحة كما هي (fallback آمن)
-(function(){
-  fetch('prices.json?_=' + Date.now())
-    .then(function(r){ return r.json(); })
-    .then(function(data){
-      var products = data.products || {};
-      function formatEUR(n){
-        return n.toFixed(2) + ' يورو';
-      }
-      Object.keys(products).forEach(function(key){
-        var item = products[key];
-        if(!item || item.price == null) return;
-        var oldEl = document.getElementById('price-old-' + key);
-        var newEl = document.getElementById('price-new-' + key);
-        if(oldEl) oldEl.textContent = formatEUR(item.price);
-        if(newEl) newEl.textContent = formatEUR(item.priceAfterDiscount);
-      });
-    })
-    .catch(function(){ /* تجاهل الخطأ — الأسعار الثابتة بالصفحة تبقى ظاهرة */ });
 })();
 </script>
 
